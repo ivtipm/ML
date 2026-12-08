@@ -84,6 +84,7 @@ query = "What is the purpose of a RAG system?"
 result = qa.invoke({"query": query})
 
 print("Ответ LLM:\n", result["result"])
+
 print("\nИспользованные документы (фрагменты):")
 for i, doc in enumerate(result.get("source_documents", []), 1):
     print(f"\n[{i}] {doc.page_content}")
