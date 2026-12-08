@@ -219,3 +219,4 @@ langchain-openai, langchain-anthropic, langchain-ollama – адаптеры в 
 
 - [Пример построения RAG на Python: LangChain + FAISS + Ollama](../../examples/RAG/rag_example.py)
 - [Малые языковые модели: применимость и области применения](../../NLP/small_llm.md)
+- [Задание курса «Введение в разработку интеллектуальных систем»](../../plans/AI_intro_2026/2026_ML_intro.md)

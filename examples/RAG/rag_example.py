@@ -7,6 +7,10 @@ requirements.txt
 # sentence-transformers==5.1.2
 # langchain-ollama==1.0.0
 # langchain-huggingface==1.1.0
+
+См. также:
+- Теория и обзор RAG: ../../tools/RAG/readme.md
+- Задание курса: ../../plans/AI_intro_2026/2026_ML_intro.md
 """
 
 from langchain_huggingface import HuggingFaceEmbeddings
